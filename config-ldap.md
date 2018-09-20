@@ -1,4 +1,7 @@
 
+# config gitlab
+sudo gedit /etc/gitlab/gitlab.rb
+
 ```
 gitlab_rails['ldap_enabled'] = true
 
@@ -45,3 +48,9 @@ gitlab_rails['ldap_servers'] = YAML.load <<-'EOS'
 #     sync_ssh_keys: false
 EOS
 ```
+
+# enabled config
+`sudo gitlab-ctl reconfigure`
+
+# views ldap users
+`sudo gitlab-rake gitlab:ldap:check`
