@@ -1,4 +1,4 @@
-# 开启ssl服务
+# 开启ssl服务(手动配置)
 
 1. step1 打开配置文件 `sudo gedit /etc/gitlab/gitlab.rb`
 2. 启动nginx的ssl证书验证服务
