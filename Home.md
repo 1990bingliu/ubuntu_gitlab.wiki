@@ -19,3 +19,23 @@
 
 * 6 重启gitlab
 `gitlab-ctl restart`
+
+* 备忘
+查看一gitlab状态 `sudo gitlab-ctl status`
+
+```
+run: alertmanager: (pid 25902) 1913s; run: log: (pid 25997) 1912s
+run: gitaly: (pid 25706) 1916s; run: log: (pid 25734) 1916s
+run: gitlab-monitor: (pid 25741) 1916s; run: log: (pid 25757) 1916s
+run: gitlab-workhorse: (pid 25681) 1917s; run: log: (pid 25697) 1916s
+run: logrotate: (pid 24198) 1963s; run: log: (pid 25699) 1916s
+run: nginx: (pid 8647) 1423s; run: log: (pid 25768) 1915s
+run: node-exporter: (pid 24634) 1950s; run: log: (pid 25733) 1916s
+run: postgres-exporter: (pid 25926) 1913s; run: log: (pid 26008) 1912s
+run: postgresql: (pid 22612) 2023s; run: log: (pid 25670) 1917s
+run: prometheus: (pid 21180) 0s; run: log: (pid 25898) 1913s
+run: redis: (pid 22415) 2029s; run: log: (pid 25743) 1916s
+run: redis-exporter: (pid 24934) 1938s; run: log: (pid 25758) 1916s
+run: sidekiq: (pid 19613) 1110s; run: log: (pid 25672) 1917s
+run: unicorn: (pid 20690) 1077s; run: log: (pid 25671) 1917s
+```
