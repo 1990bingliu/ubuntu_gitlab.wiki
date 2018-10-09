@@ -17,3 +17,5 @@
 gitlab的配置文件路径 `/etc/gitlab/gitlab.rb`
 
 gitlab集成的nginx的配置路径 `/var/opt/gitlab/nginx/conf/gitlab-http.conf`
+
+gitlab仓库的默认目录：/var/opt/gitlab/git-data/repositories
