@@ -1,4 +1,5 @@
-# 使用rails工具打开终端
+# 忘记root密码，重置root密码
+使用rails工具打开终端
 ```
 sudo gitlab-rails console production
 ```
