@@ -34,3 +34,13 @@ crontab -e
 0 3 * * * /opt/gitlab/bin/gitlab-rake gitlab:backup:create CRON=1
 sudo service cron restart 
 ```
+
+3. 还原备份
+```
+sudo cp 140623891_gitlab_backup.tar  /var/opt/gitlab/backups/ 
+sudo gitlab-ctl stop unicorn
+sudo gitlab-ctl stop sidekiq
+sudo gitlab-rake gitlab:backup:restore BACKUP=140623891   -- 备份文件名的时间戳前缀
+sudo gitlab-ctl start
+sudo gitlab-rake gitlab:check SANITIZE=true
+```
