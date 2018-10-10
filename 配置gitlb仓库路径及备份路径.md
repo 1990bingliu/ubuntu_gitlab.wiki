@@ -27,8 +27,9 @@ gitlab_rails['backup_keep_time'] = 864000  #保留10天,秒为单位
 1. 备份指令
 `$ sudo gitlab-rake gitlab:backup:create`
 
-2. 设置自动备份
-
+2. 设置定时自动备份任务
+每天凌晨3点自动备份
 ```
-
+crontab -e
+0 3 * * * /opt/gitlab/bin/gitlab-rake gitlab:backup:create CRON=1
 ```
