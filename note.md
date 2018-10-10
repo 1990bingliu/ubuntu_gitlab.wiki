@@ -22,6 +22,6 @@ gitlab集成的nginx的配置路径 `/var/opt/gitlab/nginx/conf/gitlab-http.conf
 
 gitlab仓库的默认目录：/var/opt/gitlab/git-data/repositories
 
-gitlab默认备份目录： 
+gitlab默认备份目录： /var/opt/gitlab/backups
 
 gitlab版本查看 : cat /opt/gitlab/embedded/service/gitlab-rails/VERSION
