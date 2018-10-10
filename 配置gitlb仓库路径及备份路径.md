@@ -45,3 +45,6 @@ sudo gitlab-rake gitlab:backup:restore BACKUP=140623891   -- 备份文件名的�
 sudo gitlab-ctl start
 sudo gitlab-rake gitlab:check SANITIZE=true
 ```
+
+4. gitlab迁移
+Gitlab迁移与恢复一样，但是要求两个GitLab版本号一致
