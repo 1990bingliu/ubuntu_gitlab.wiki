@@ -32,4 +32,5 @@ gitlab_rails['backup_keep_time'] = 864000  #保留10天,秒为单位
 ```
 crontab -e
 0 3 * * * /opt/gitlab/bin/gitlab-rake gitlab:backup:create CRON=1
+sudo service cron restart 
 ```
