@@ -1,0 +1,29 @@
+# gitlab 仓库路径修改
+1. 打开gitlab配置文件 gitlab.rb
+`$ sudo gedit /etc/gitlab/gitlab.rb`
+
+2. 修改git_data_dirs
+```
+git_data_dirs({
+   "default" => {
+     "path" => "/mnt/nfs/data"
+    }
+ })
+```
+
+3. 生效gitlab配置
+`$ sudo gitlab-ctl reconfigure`
+
+
+# gitlab 备份目录修改
+```
+gitlab_rails['manage_backup_path'] = true
+gitlab_rails['backup_path'] = "/mnt/nfs/gitlab-backup" #备份目录
+gitlab_rails['backup_archive_permissions'] = 0644 #生成的文件权限
+gitlab_rails['backup_keep_time'] = 864000  #保留10天,秒为单位
+```
+
+# 备份及还原操作
+```
+
+```
