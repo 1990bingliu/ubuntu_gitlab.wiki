@@ -24,6 +24,11 @@ gitlab_rails['backup_keep_time'] = 864000  #保留10天,秒为单位
 ```
 
 # 备份及还原操作
+1. 备份指令
+`$ sudo gitlab-rake gitlab:backup:create`
+
+2. 设置自动备份
+
 ```
 
 ```
