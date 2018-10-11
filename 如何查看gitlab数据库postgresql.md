@@ -45,12 +45,29 @@ $ \q                #退出
 ```
 # 常用postgresql维护操作命令
 ```
+#登录数据库
+```
+psql -U pg_user -d pg_db -h pg_host -p 5432
+```
+
+###########
 #备份数据库dbname
 pg_dump dbname > /usr/local/pgsql/backup/pg.dmp 
+#备份数据库
+#pg_dump -h PG_HOST -U PG_USER DATABASE > DATABASE.bak
+#备份数据表
+#pg_dump -h localhost -U postgres(用户名) 数据库名(缺省时同用户名)  -t table(表名) >data.bak
+
+
 #删除数据库dbname 
 dropdb dbname  
 #创建新数据库（恢复之前需创建数据库） 
 createdb dbname 
+
 #恢复数据 
 psql dbname < /usr/local/pgsql/backup/pg.dmp 
+#恢复数据库
+psql -h PG_HOST -U PG_USER -d DATABASE < DATABASE.bak
+#恢复数据表
+psql -h PG_HOST -U PG_USER -d DATABASE -f DATABASE.bak
 ```
