@@ -39,7 +39,18 @@ $ psql -h /var/opt/gitlab/postgresql -d gitlabhq_production #登录到postgresql
 ```
 $ \l                #查看所有数据库 =mysql, show databases
 $ \dt               #查看多表
-$ \d [table name]   #查看表,无参数 表当前所有的数据表
+$ \d [table name]   #查看表结构,无参数时表当前所有的数据表
 $ \d+ [table name]  #查看表信息
 $ \q                #退出
+```
+# 常用postgresql维护操作命令
+```
+#备份数据库dbname
+pg_dump dbname > /usr/local/pgsql/backup/pg.dmp 
+#删除数据库dbname 
+dropdb dbname  
+#创建新数据库（恢复之前需创建数据库） 
+createdb dbname 
+#恢复数据 
+psql dbname < /usr/local/pgsql/backup/pg.dmp 
 ```
