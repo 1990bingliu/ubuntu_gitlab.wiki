@@ -34,6 +34,8 @@ crontab -e
 0 3 * * * /opt/gitlab/bin/gitlab-rake gitlab:backup:create CRON=1
 sudo service cron restart 
 ```
+注意： `sudo crontab -e` 与 `crontab -e` 编辑的不是同一个文件，对应不用户权限的定时任务
+
 注意：环境变量CRON=1的作用是如果没有任何错误发生时， 抑制备份脚本的所有进度输出
 
 3. 还原备份
