@@ -14,6 +14,7 @@
 # 备份指令
 `gitlab-rake gitlab:backup:create`
 
+# 重置gitlab数据（清空数据库及仓库） `gitlab-rake gitlab:setup`
 # 备忘路径
 
 gitlab的配置文件路径 `/etc/gitlab/gitlab.rb`
