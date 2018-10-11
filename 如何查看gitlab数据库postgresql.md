@@ -37,7 +37,9 @@ $ psql -h /var/opt/gitlab/postgresql -d gitlabhq_production #登录到postgresql
 
 # postgresql 常用操作命令
 ```
-$ \dt             #查看多表
-$ \d [table name] #查看单表
-$ \q              #退出
+$ \l                #查看所有数据库 =mysql, show databases
+$ \dt               #查看多表
+$ \d [table name]   #查看表,无参数 表当前所有的数据表
+$ \d+ [table name]  #查看表信息
+$ \q                #退出
 ```
