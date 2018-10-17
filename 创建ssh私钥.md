@@ -11,7 +11,7 @@ id_rsa  id_rsa.pub  known_hosts
 ```
 $ ssh-keygen -t rsa -C "abc@ex.com"
 ```
-3. step.3 氢*.pub公钥上传到gitlab中
+3. step.3 把*.pub公钥上传到gitlab中
 
 
 # 配置多个ssh私钥
