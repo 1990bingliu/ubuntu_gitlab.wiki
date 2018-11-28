@@ -6,4 +6,4 @@
 * 使用看板管理管理Issue
 * 使用里程碑查看管理Issue，查看进度
 
-需要在push时，关闭问题的，在提交commit时，添加 [fiex #1]
+需要在push时，关闭问题的，在提交commit时，添加 [ fixes #2 ] 或 [ close #1]
