@@ -4,7 +4,7 @@
 `sudo apt-get install -y curl openssh-server ca-certificates postfix`
 
 * 2添加gitlab的安装包及库
-`curl https://packages.gitlab.com/install/repositories/gitlab/gitlab-ce/script.deb.sh | sudo bash`
+`curl -s https://packages.gitlab.com/install/repositories/gitlab/gitlab-ce/script.deb.sh | sudo bash`
 
 * 3安装gitlab (or: sudo apt-get install gitlab-ce)
 `sudo EXTERNAL_URL="http://gitlab.example.com" apt-get install gitlab-ce`
@@ -39,3 +39,11 @@ run: redis-exporter: (pid 24934) 1938s; run: log: (pid 25758) 1916s
 run: sidekiq: (pid 19613) 1110s; run: log: (pid 25672) 1917s
 run: unicorn: (pid 20690) 1077s; run: log: (pid 25671) 1917s
 ```
+
+### 备忘
+一般自动安装比较慢，很可能安装不成功
+所以需要直接把安装包下载下来
+
+安装包：https://packages.gitlab.com/gitlab/gitlab-ce
+
+中文包：https://gitlab.com/xhang/gitlab/tree/12-3-stable-zh
