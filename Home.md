@@ -17,7 +17,7 @@
 * 5 重置所有配置
 `sudo gitlab-ctl reconfigure`
 
-* 6 重启gitlab
+* 6 重启gitlabr
 `gitlab-ctl restart`
 
 * 备忘
