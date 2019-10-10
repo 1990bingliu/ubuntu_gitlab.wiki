@@ -15,3 +15,6 @@ ps -ef | grep gitlab-runner
 # 默认的 如下
 # root       790     1  0 12:32 ?        00:00:04 /usr/lib/gitlab-runner/gitlab-runner run --working-directory /home/gitlab-runner --config /etc/gitlab-runner/config.toml --service gitlab-runner --syslog --user gitlab-runner
 ```
+
+* 删除注册信息 `sudo gitlab-runner unregister --name "名称" `
+* 查看注册列表 `sudo gitlab-runner list`
