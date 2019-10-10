@@ -28,6 +28,8 @@ Whether to run untagged builds：这里选择 true ，代码上传后会能够�
 Whether to lock Runner to current project：直接回车，不用输入任何口令
 Please enter the executor：选择 runner 类型，这里我们选择的是 shell
 ```
+> 注意：CI 的地址和令牌，在 项目 --> 设置 --> CI/CD --> Runner 设置
+> 注意: tag需要记好，在创建.gitlab-ci.yml文件时，需要与每个stage下的tags对应，否则该阶段的脚步不会执行（一直显示pending）
 
 注册成功的信息存在 `/etc/gitlab-runner/config.toml`
 ```
@@ -48,6 +50,9 @@ check_interval = 0
     [runners.cache.s3]
     [runners.cache.gcs]
 ```
+
+
+
 
 
 可通过`$ gitlab-runner list` 查看当前的runner
