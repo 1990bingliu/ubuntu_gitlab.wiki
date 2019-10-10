@@ -60,5 +60,9 @@ runner注册之后是需要启动的，命令sudo gitlab-runner run，否则你�
 
 
 
-可通过`$ gitlab-runner list` 查看当前的runner
+
+### 分析
+为什么在yml中添加cp -r * /opt/web就可以完成部署了？
+
+在安装Runner时，我们说到工作目录，在工作目录下有一个builds目录，Runner的一切工作都在这个目录下面进行。每次提交代码Runner就会自己fetch下代码，所以Runner默认就在本地代码仓库所在路径下。所以直接执行cp -r * /opt/web就可以把程序都复制过去了。当然，大家可以加上编译的命令，然后再部署。任你发挥。
 
