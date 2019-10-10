@@ -1,3 +1,4 @@
+```
 # 在root下执行
 # 删除服务
 gitlab-runner uninstall
@@ -13,3 +14,4 @@ ps -ef | grep gitlab-runner
 输出：root     17454     1  0 Mar23 ?        01:18:03 /usr/bin/gitlab-runner run --working-directory /home/jack --config /etc/gitlab-runner/config.toml --service gitlab-runner --syslog --user jack
 # 默认的 如下
 # root       790     1  0 12:32 ?        00:00:04 /usr/lib/gitlab-runner/gitlab-runner run --working-directory /home/gitlab-runner --config /etc/gitlab-runner/config.toml --service gitlab-runner --syslog --user gitlab-runner
+```
