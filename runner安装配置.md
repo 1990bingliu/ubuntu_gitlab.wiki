@@ -51,6 +51,24 @@ check_interval = 0
     [runners.cache.gcs]
 ```
 
+### 3. 创建.gitlab-ci.yml
+```
+stages: 
+    - build
+    - deploy
+build:
+    stage: build
+    script: npm build
+deploy:
+    stage: deploy
+    script:
+      - cp -r * /opt/web
+    only:
+      - dev
+    tags:
+      - web_dev
+```
+
 ### 3. 启动
 ```
 sudo gitlab-runner run
