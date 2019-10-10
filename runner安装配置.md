@@ -51,6 +51,11 @@ check_interval = 0
     [runners.cache.gcs]
 ```
 
+### 3. 启动
+```
+sudo gitlab-runner run
+```
+runner注册之后是需要启动的，命令sudo gitlab-runner run，否则你的pipeline将一直处于pending状态。
 
 
 
