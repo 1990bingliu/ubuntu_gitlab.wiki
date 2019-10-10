@@ -8,8 +8,10 @@ curl https://packages.gitlab.com/gpg.key 2> /dev/null | sudo apt-key add - &>/de
 sudo apt-get update
 sudo apt-get install gitlab-runner
 ```
+`https://blog.csdn.net/WMSOK/article/details/80017467`
 
-https://blog.csdn.net/WMSOK/article/details/80017467
+> 默认情况，Runner是通过gitlab-runner的这个用户来执行一系列操作，其工作目录也是在gitlab-runner的用户目录下面。如果使用默认gitlab-runner用户操作一些文件时经常会遇到权限问题，就需要给gitlab-runner赋权。
+> 默认认的gitlab-runner用户目录在 `/home/`下可以看到，runner时，会自动 fetch文件到工作目录下的builds中
 
 ### 2. 配置与GitLab CI 绑定
 
