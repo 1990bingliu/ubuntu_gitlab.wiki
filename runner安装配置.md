@@ -11,7 +11,7 @@ sudo apt-get install gitlab-runner
 
 https://blog.csdn.net/WMSOK/article/details/80017467
 
-### 2. 配置
+### 2. 配置与GitLab CI 绑定
 
 ```
 sudo gitlab-runner register
